@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aivideotools.example.com/sitemap.xml
